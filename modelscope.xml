@@ -5,7 +5,20 @@
     <link>https://api-inference.modelscope.cn</link>
     <description>Model catalog scraped from https://api-inference.modelscope.cn</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:42:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:15:07 +0000</lastBuildDate>
+  <item>
+    <title>【ModelScope】XingChen-AGI/Xing4.1-Preview</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.1-Preview</guid>
+    <pubDate>Mon, 30 Nov 2026 11:19:19 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.1-Preview
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-11-30 11:19:19 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
+  </item>
   <item>
     <title>【ModelScope】deepseek-ai/DeepSeek-V4.1-Flash-1017</title>
     <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017</link>

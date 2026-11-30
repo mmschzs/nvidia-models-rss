@@ -5,7 +5,7 @@
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <description>Model catalog scraped from https://developer.amd.com.cn/radeon/tokenfactory</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 23:42:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 06:15:07 +0000</lastBuildDate>
   <item>
     <title>【AMD】Hy4-flash</title>
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
@@ -287,7 +287,7 @@ Providers: Radeon Cloud
 Context Length: 262,144
 Model ID: model_gateway:Qwen3.8-Flash-Next
 Tags: #API #OpenAI compatible
-Pricing: Input: 0.11 pts / 1M tokens • Output: 0.22 pts / 1M tokens • Cache read: 0.0022000000000000003 pts / 1M tokens</description>
+Pricing: Input: 0.03666 pts / 1M tokens • Output: 0.07333000000000001 pts / 1M tokens • Cache read: 0.00073 pts / 1M tokens</description>
     <category>Fast</category>
     <category>LLM (Text)</category>
     <category>Qwen</category>
