@@ -5,24 +5,24 @@
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <description>Model catalog scraped from https://developer.amd.com.cn/radeon/tokenfactory</description>
     <language>en</language>
-    <lastBuildDate>Wed, 02 Dec 2026 01:14:26 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:16:08 +0000</lastBuildDate>
   <item>
     <title>【AMD】Inkling-2-Mini</title>
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <guid isPermaLink="false">amd:model_gateway:Inkling-2-Mini</guid>
     <pubDate>Tue, 01 Dec 2026 01:04:43 +0000</pubDate>
     <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
-    <description>Inkling-2-Mini served on AMD Radeon GPUs. 128K context, text and image input. Thinking is on by default and can be turned off (see the model docs).
+    <description>Vision model: charts, invoices, screenshots and photos. 128K context.
 Publisher: Thinking Machines
-Badge: New
-Status: New
+Badge: Vision
+Status: Vision
 Use Case: VLM (Vision)
 Providers: Radeon Cloud
 Context Length: 131,072
 Model ID: model_gateway:Inkling-2-Mini
 Tags: #API #OpenAI compatible
 Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
-    <category>New</category>
+    <category>Vision</category>
     <category>VLM (Vision)</category>
     <category>Thinking Machines</category>
     <category>API</category>
