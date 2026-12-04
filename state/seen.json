@@ -16,6 +16,7 @@
   "amd:model_gateway:OmniVoice": "2026-10-16T16:06:22+00:00",
   "amd:model_gateway:Qwen3.8-27B": "2026-09-14T17:43:13+00:00",
   "amd:model_gateway:Qwen3.8-Flash-Next": "2026-09-10T11:55:20+00:00",
+  "amd:model_gateway:Qwen4-35B-A3B": "2026-12-04T07:31:37+00:00",
   "amd:model_gateway:d3": "2026-10-16T16:06:23+00:00",
   "amd:model_gateway:d3-flash": "2026-10-16T16:06:23+00:00",
   "amd:model_gateway:whisper-large-v3-turbo": "2026-10-14T03:35:21+00:00",
