@@ -5,7 +5,29 @@
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <description>Model catalog scraped from https://developer.amd.com.cn/radeon/tokenfactory</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:31:45 +0000</lastBuildDate>
+  <item>
+    <title>【AMD】Qwen4-35B-A3B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Qwen4-35B-A3B</guid>
+    <pubDate>Fri, 04 Dec 2026 07:31:37 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Qwen4-35B-A3B served by the AMD GPU Cloud
+Publisher: Qwen
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 1,048,576
+Model ID: model_gateway:Qwen4-35B-A3B
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Qwen</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
   <item>
     <title>【AMD】Inkling-2-Mini</title>
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>

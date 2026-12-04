@@ -5,7 +5,20 @@
     <link>https://api-inference.modelscope.cn</link>
     <description>Model catalog scraped from https://api-inference.modelscope.cn</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:16:08 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:31:45 +0000</lastBuildDate>
+  <item>
+    <title>【ModelScope】Qwen/Qwen4-35B-A3B</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen4-35B-A3B</guid>
+    <pubDate>Fri, 04 Dec 2026 10:19:13 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B">ModelScope</source>
+    <description>Model: Qwen/Qwen4-35B-A3B
+Namespace: Qwen
+Owner: system
+Created: 2026-12-04 10:19:13 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
   <item>
     <title>【ModelScope】XingChen-AGI/Xing4.1-Preview</title>
     <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview</link>
