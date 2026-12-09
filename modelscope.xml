@@ -5,7 +5,33 @@
     <link>https://api-inference.modelscope.cn</link>
     <description>Model catalog scraped from https://api-inference.modelscope.cn</description>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:41:04 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:14:18 +0000</lastBuildDate>
+  <item>
+    <title>【ModelScope】XingChen-AGI/Xing4.0-29B-Intent</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.0-29B-Intent</guid>
+    <pubDate>Wed, 09 Dec 2026 11:04:21 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.0-29B-Intent
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-12-09 11:04:21 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
+  </item>
+  <item>
+    <title>【ModelScope】XingChen-AGI/Xing4.0-29B-A4B</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-A4B</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.0-29B-A4B</guid>
+    <pubDate>Wed, 09 Dec 2026 11:04:04 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-A4B">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.0-29B-A4B
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-12-09 11:04:04 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
+  </item>
   <item>
     <title>【ModelScope】Qwen/Qwen4-35B-A3B</title>
     <link>https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B</link>
