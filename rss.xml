@@ -5,12 +5,12 @@
     <link>https://build.nvidia.com/models</link>
     <description>Aggregated model catalog feed built from NVIDIA Build and AMD Radeon TokenFactory.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 10 Dec 2026 13:02:27 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:53:57 +0000</lastBuildDate>
   <item>
     <title>【NVIDIA】wan2.2-animate-2-14b</title>
     <link>https://build.nvidia.com/wan-ai/wan2.2-animate-2-14b</link>
     <guid isPermaLink="false">https://build.nvidia.com/wan-ai/wan2.2-animate-2-14b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/wan-ai/wan2.2-animate-2-14b">NVIDIA</source>
     <description>Wan2.2-Animate-2 is a novel end-to-end character animation framework
 Features: Downloadable</description>
@@ -21,7 +21,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】parakeet-tdt-0.6b</title>
     <link>https://build.nvidia.com/nvidia/parakeet-tdt-0_6b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/parakeet-tdt-0_6b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/parakeet-tdt-0_6b">NVIDIA</source>
     <description>Multilingual ASR across 25 European languages with punctuation, capitalization, and word timestamps
 Features: Downloadable</description>
@@ -32,7 +32,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】glm-5-3-flash</title>
     <link>https://build.nvidia.com/z-ai/glm-5-3-flash</link>
     <guid isPermaLink="false">https://build.nvidia.com/z-ai/glm-5-3-flash</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/z-ai/glm-5-3-flash">NVIDIA</source>
     <description>Multimodal 320B-total / 18B-active MoE with hybrid KDA and sparse MLA attention, native FP8 weights, reasoning and tool calling.
 Features: Free Endpoint</description>
@@ -43,7 +43,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Kumo Relational</title>
     <link>https://build.nvidia.com/nvidia/kumo-relational</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/kumo-relational</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/kumo-relational">NVIDIA</source>
     <description>A relational foundation model for prediction over structured, multi-table data.
 Features: Downloadable | Free Endpoint</description>
@@ -55,7 +55,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】3D Body Pose</title>
     <link>https://build.nvidia.com/nvidia/body-pose</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/body-pose</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/body-pose">NVIDIA</source>
     <description>Estimate 3D human body pose and skeleton from video input.
 Features: Downloadable | Free Endpoint</description>
@@ -67,7 +67,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】Kumo Tabular</title>
     <link>https://build.nvidia.com/nvidia/kumo-tabular</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/kumo-tabular</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/kumo-tabular">NVIDIA</source>
     <description>A tabular in-context learning model for classification and regression over structured tables.
 Features: Downloadable | Free Endpoint</description>
@@ -79,7 +79,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】Step 5 Preview</title>
     <link>https://build.nvidia.com/stepfun-ai/step-5-preview</link>
     <guid isPermaLink="false">https://build.nvidia.com/stepfun-ai/step-5-preview</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/stepfun-ai/step-5-preview">NVIDIA</source>
     <description>Preview of StepFun's Step 5: ~600B-total / 27B-active multimodal MoE (text and image in, text out) with 1M context, reasoning and tool calling, served in NVFP4.
 Features: Free Endpoint</description>
@@ -90,7 +90,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-super-vl-120b-a12b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b">NVIDIA</source>
     <description>Nemotron 3.5 Super early-access reasoning model for agentic, coding, tool-calling, and multimodal workloads
 Features: Free Endpoint</description>
@@ -101,7 +101,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】flux-3-image-klein</title>
     <link>https://build.nvidia.com/black-forest-labs/flux-3-image-klein</link>
     <guid isPermaLink="false">https://build.nvidia.com/black-forest-labs/flux-3-image-klein</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/black-forest-labs/flux-3-image-klein">NVIDIA</source>
     <description>FLUX 3 Image Klein is a state-of-the-art open-weight image generation and editing model
 Features: Downloadable</description>
@@ -112,7 +112,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】rfd4-proteina</title>
     <link>https://build.nvidia.com/ipd/rfd4-proteina</link>
     <guid isPermaLink="false">https://build.nvidia.com/ipd/rfd4-proteina</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/ipd/rfd4-proteina">NVIDIA</source>
     <description>A unified generative model for protein, enzyme, binder and antibody design.
 Features: Free Endpoint</description>
@@ -123,7 +123,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】minimax-m3.1-flash</title>
     <link>https://build.nvidia.com/minimaxai/minimax-m3.1-flash</link>
     <guid isPermaLink="false">https://build.nvidia.com/minimaxai/minimax-m3.1-flash</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/minimaxai/minimax-m3.1-flash">NVIDIA</source>
     <description>MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity.
 Features: Free Endpoint</description>
@@ -134,7 +134,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-embed-8b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b">NVIDIA</source>
     <description>8B multimodal embedding model for text and document-image retrieval in RAG applications.
 Features: Free Endpoint</description>
@@ -145,7 +145,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-embed-1b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b">NVIDIA</source>
     <description>1B multimodal embedding model for text and document-image retrieval in RAG applications.
 Features: Free Endpoint</description>
@@ -156,7 +156,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-rerank-8b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b">NVIDIA</source>
     <description>8B multimodal reranking model that scores how relevant a text or document-image passage is to a query.
 Features: Free Endpoint</description>
@@ -167,7 +167,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Nemotron 3.5 Bolt E4B</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b">NVIDIA</source>
     <description>Compact text model for reasoning, tool calling, and agentic chat.
 Features: Free Endpoint</description>
@@ -178,7 +178,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-parse</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-parse</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-parse</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-parse">NVIDIA</source>
     <description>Extract text, tables, and document layout from page images.
 Features: Free Endpoint</description>
@@ -189,7 +189,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Mistral Large 4</title>
     <link>https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b</link>
     <guid isPermaLink="false">https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/mistralai/mistral-large-4-1t-a52b">NVIDIA</source>
     <description>Mistral Large 4 from Mistral AI, a 1T-total / 52B-active granular MoE for text and image input with reasoning, function calling and structured outputs, served in NVFP4 with DSpark speculative decoding.
 Features: Deprecation in 5d | Free Endpoint</description>
@@ -201,7 +201,7 @@ Features: Deprecation in 5d | Free Endpoint</description>
     <title>【NVIDIA】kimi-k3.1-pro</title>
     <link>https://build.nvidia.com/moonshotai/kimi-k3_1-pro</link>
     <guid isPermaLink="false">https://build.nvidia.com/moonshotai/kimi-k3_1-pro</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/moonshotai/kimi-k3_1-pro">NVIDIA</source>
     <description>3T-class open model with 1M-token context specialized for agentic coding, 3D modeling, and finance
 Features: Downloadable | Free Endpoint</description>
@@ -213,7 +213,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】gliner2-pii</title>
     <link>https://build.nvidia.com/fastino/gliner2-pii</link>
     <guid isPermaLink="false">https://build.nvidia.com/fastino/gliner2-pii</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/fastino/gliner2-pii">NVIDIA</source>
     <description>Extract PII character spans and confidence scores with the Fastino GLiNER2 privacy filter.
 Features: Free Endpoint</description>
@@ -224,7 +224,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-transcribe</title>
     <link>https://build.nvidia.com/nvidia/nemotron-transcribe</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-transcribe</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-transcribe">NVIDIA</source>
     <description>Multilingual offline speech transcription and speech translation.
 Features: Downloadable</description>
@@ -235,7 +235,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】nemotron-3.5-rerank-1b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b">NVIDIA</source>
     <description>1B multimodal reranking model that scores how relevant a text or document-image passage is to a query.
 Features: Free Endpoint</description>
@@ -246,7 +246,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Inkling 2 Small</title>
     <link>https://build.nvidia.com/thinkingmachines/inkling-2-small</link>
     <guid isPermaLink="false">https://build.nvidia.com/thinkingmachines/inkling-2-small</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/thinkingmachines/inkling-2-small">NVIDIA</source>
     <description>Inkling 2 Small is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.
 Features: Free Endpoint</description>
@@ -257,7 +257,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Perplexity Decider v1.3</title>
     <link>https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3</link>
     <guid isPermaLink="false">https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3">NVIDIA</source>
     <description>Structured decisions and probabilities for text classification, routing, and scoring.
 Features: Free Endpoint</description>
@@ -268,7 +268,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Inkling 2 Mini</title>
     <link>https://build.nvidia.com/thinkingmachines/inkling-2-mini</link>
     <guid isPermaLink="false">https://build.nvidia.com/thinkingmachines/inkling-2-mini</guid>
-    <pubDate>Thu, 10 Dec 2026 13:02:15 +0000</pubDate>
+    <pubDate>Fri, 11 Dec 2026 08:53:49 +0000</pubDate>
     <source url="https://build.nvidia.com/thinkingmachines/inkling-2-mini">NVIDIA</source>
     <description>Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.
 Features: Free Endpoint</description>
