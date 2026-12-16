@@ -5,7 +5,29 @@
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <description>Model catalog scraped from https://developer.amd.com.cn/radeon/tokenfactory</description>
     <language>en</language>
-    <lastBuildDate>Wed, 16 Dec 2026 01:54:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:42:52 +0000</lastBuildDate>
+  <item>
+    <title>【AMD】Qwen3-Embedding-8B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Qwen3-Embedding-8B</guid>
+    <pubDate>Wed, 16 Dec 2026 16:42:44 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Qwen's 8B text embedding model: 4096-dimension vectors (fewer with the dimensions parameter) on /v1/embeddings, for multilingual and code retrieval.
+Publisher: Qwen
+Badge: Free
+Status: Free
+Use Case: Embedding (Vector)
+Providers: Radeon Cloud
+Model ID: model_gateway:Qwen3-Embedding-8B
+Tags: #API #OpenAI compatible #Embedding
+Pricing: Input: 0.035 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>Embedding (Vector)</category>
+    <category>Qwen</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+    <category>Embedding</category>
+  </item>
   <item>
     <title>【AMD】Qwen4-35B-A3B</title>
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
