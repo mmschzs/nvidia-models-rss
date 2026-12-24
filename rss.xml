@@ -5,12 +5,598 @@
     <link>https://build.nvidia.com/models</link>
     <description>Aggregated model catalog feed built from NVIDIA Build and AMD Radeon TokenFactory.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:55:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:16:01 +0000</lastBuildDate>
+  <item>
+    <title>【ModelScope】MiniMax/MiniMax-M2.5:auto</title>
+    <link>https://www.modelscope.cn/models/MiniMax/MiniMax-M2.5:auto</link>
+    <guid isPermaLink="false">modelscope:MiniMax/MiniMax-M2.5:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MiniMax/MiniMax-M2.5:auto">ModelScope</source>
+    <description>Model: MiniMax/MiniMax-M2.5:auto
+Namespace: MiniMax
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MiniMax</category>
+  </item>
+  <item>
+    <title>【ModelScope】MiniMax/MiniMax-M2.7:auto</title>
+    <link>https://www.modelscope.cn/models/MiniMax/MiniMax-M2.7:auto</link>
+    <guid isPermaLink="false">modelscope:MiniMax/MiniMax-M2.7:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MiniMax/MiniMax-M2.7:auto">ModelScope</source>
+    <description>Model: MiniMax/MiniMax-M2.7:auto
+Namespace: MiniMax
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MiniMax</category>
+  </item>
+  <item>
+    <title>【ModelScope】MiniMax/MiniMax-M3:auto</title>
+    <link>https://www.modelscope.cn/models/MiniMax/MiniMax-M3:auto</link>
+    <guid isPermaLink="false">modelscope:MiniMax/MiniMax-M3:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MiniMax/MiniMax-M3:auto">ModelScope</source>
+    <description>Model: MiniMax/MiniMax-M3:auto
+Namespace: MiniMax
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MiniMax</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen3.5-122B-A10B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.5-122B-A10B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.5-122B-A10B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.5-122B-A10B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.5-122B-A10B:auto
+Namespace: Qwen
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen3.5-27B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.5-27B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.5-27B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.5-27B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.5-27B:auto
+Namespace: Qwen
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen3.5-35B-A3B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.5-35B-A3B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.5-35B-A3B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.5-35B-A3B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.5-35B-A3B:auto
+Namespace: Qwen
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen3.5-397B-A17B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.5-397B-A17B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.5-397B-A17B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.5-397B-A17B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.5-397B-A17B:auto
+Namespace: Qwen
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Shanghai_AI_Laboratory/Intern-S1-Pro:auto</title>
+    <link>https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1-Pro:auto</link>
+    <guid isPermaLink="false">modelscope:Shanghai_AI_Laboratory/Intern-S1-Pro:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1-Pro:auto">ModelScope</source>
+    <description>Model: Shanghai_AI_Laboratory/Intern-S1-Pro:auto
+Namespace: Shanghai_AI_Laboratory
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Shanghai_AI_Laboratory</category>
+  </item>
+  <item>
+    <title>【ModelScope】XiaomiMiMo/MiMo-V2-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/XiaomiMiMo/MiMo-V2-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:XiaomiMiMo/MiMo-V2-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XiaomiMiMo/MiMo-V2-Flash:auto">ModelScope</source>
+    <description>Model: XiaomiMiMo/MiMo-V2-Flash:auto
+Namespace: XiaomiMiMo
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XiaomiMiMo</category>
+  </item>
+  <item>
+    <title>【ModelScope】XiaomiMiMo/MiMo-V2.5-Pro:auto</title>
+    <link>https://www.modelscope.cn/models/XiaomiMiMo/MiMo-V2.5-Pro:auto</link>
+    <guid isPermaLink="false">modelscope:XiaomiMiMo/MiMo-V2.5-Pro:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XiaomiMiMo/MiMo-V2.5-Pro:auto">ModelScope</source>
+    <description>Model: XiaomiMiMo/MiMo-V2.5-Pro:auto
+Namespace: XiaomiMiMo
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XiaomiMiMo</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/AutoGLM-Phone-9B:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/AutoGLM-Phone-9B:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/AutoGLM-Phone-9B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/AutoGLM-Phone-9B:auto">ModelScope</source>
+    <description>Model: ZhipuAI/AutoGLM-Phone-9B:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-4.5:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-4.5:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-4.5:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-4.5:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-4.5:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-4.6:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-4.6:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-4.6:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-4.6:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-4.6:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-4.7:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-4.7:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-4.7:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-4.7:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-4.7:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5.1:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5.1:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5.1:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5.1:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5.1:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5.2:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5.2:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5.2:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5.2:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5.2:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5.3-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5.3-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5.3-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5.3-Flash:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5.3-Flash:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5.3:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5.3:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5.3:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5.3:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5.3:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5.4:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5.4:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5.4:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5.4:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5.4:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】ZhipuAI/GLM-5:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-5:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-5:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-5:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-5:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-R1-0528:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-0528:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-R1-0528:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-R1-0528:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-R1-0528:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4-Flash-0731:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-0731:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4-Flash-0731:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash-0731:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4-Flash-0731:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Flash:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4-Flash:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4-Pro-0813:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4-Pro-0813:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro-0813:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4-Pro-0813:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4-Pro:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4-Pro:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4-Pro:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4-Pro:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4.1-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4.1-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4.1-Flash:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】iic/GUI-Owl-7B:auto</title>
+    <link>https://www.modelscope.cn/models/iic/GUI-Owl-7B:auto</link>
+    <guid isPermaLink="false">modelscope:iic/GUI-Owl-7B:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/iic/GUI-Owl-7B:auto">ModelScope</source>
+    <description>Model: iic/GUI-Owl-7B:auto
+Namespace: iic
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>iic</category>
+  </item>
+  <item>
+    <title>【ModelScope】inclusionAI/Ling-2.6-1T:auto</title>
+    <link>https://www.modelscope.cn/models/inclusionAI/Ling-2.6-1T:auto</link>
+    <guid isPermaLink="false">modelscope:inclusionAI/Ling-2.6-1T:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/inclusionAI/Ling-2.6-1T:auto">ModelScope</source>
+    <description>Model: inclusionAI/Ling-2.6-1T:auto
+Namespace: inclusionAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>inclusionAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】inclusionAI/Ling-2.6-flash:auto</title>
+    <link>https://www.modelscope.cn/models/inclusionAI/Ling-2.6-flash:auto</link>
+    <guid isPermaLink="false">modelscope:inclusionAI/Ling-2.6-flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/inclusionAI/Ling-2.6-flash:auto">ModelScope</source>
+    <description>Model: inclusionAI/Ling-2.6-flash:auto
+Namespace: inclusionAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>inclusionAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】inclusionAI/Ling-3.0-flash:auto</title>
+    <link>https://www.modelscope.cn/models/inclusionAI/Ling-3.0-flash:auto</link>
+    <guid isPermaLink="false">modelscope:inclusionAI/Ling-3.0-flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/inclusionAI/Ling-3.0-flash:auto">ModelScope</source>
+    <description>Model: inclusionAI/Ling-3.0-flash:auto
+Namespace: inclusionAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>inclusionAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】inclusionAI/Ring-2.6-1T:auto</title>
+    <link>https://www.modelscope.cn/models/inclusionAI/Ring-2.6-1T:auto</link>
+    <guid isPermaLink="false">modelscope:inclusionAI/Ring-2.6-1T:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/inclusionAI/Ring-2.6-1T:auto">ModelScope</source>
+    <description>Model: inclusionAI/Ring-2.6-1T:auto
+Namespace: inclusionAI
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>inclusionAI</category>
+  </item>
+  <item>
+    <title>【ModelScope】moonshotai/Kimi-K2.5:auto</title>
+    <link>https://www.modelscope.cn/models/moonshotai/Kimi-K2.5:auto</link>
+    <guid isPermaLink="false">modelscope:moonshotai/Kimi-K2.5:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/moonshotai/Kimi-K2.5:auto">ModelScope</source>
+    <description>Model: moonshotai/Kimi-K2.5:auto
+Namespace: moonshotai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>moonshotai</category>
+  </item>
+  <item>
+    <title>【ModelScope】moonshotai/Kimi-K2.6:auto</title>
+    <link>https://www.modelscope.cn/models/moonshotai/Kimi-K2.6:auto</link>
+    <guid isPermaLink="false">modelscope:moonshotai/Kimi-K2.6:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/moonshotai/Kimi-K2.6:auto">ModelScope</source>
+    <description>Model: moonshotai/Kimi-K2.6:auto
+Namespace: moonshotai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>moonshotai</category>
+  </item>
+  <item>
+    <title>【ModelScope】moonshotai/Kimi-K2.7-Code:auto</title>
+    <link>https://www.modelscope.cn/models/moonshotai/Kimi-K2.7-Code:auto</link>
+    <guid isPermaLink="false">modelscope:moonshotai/Kimi-K2.7-Code:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/moonshotai/Kimi-K2.7-Code:auto">ModelScope</source>
+    <description>Model: moonshotai/Kimi-K2.7-Code:auto
+Namespace: moonshotai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>moonshotai</category>
+  </item>
+  <item>
+    <title>【ModelScope】moonshotai/Kimi-K3.1-Pro:auto</title>
+    <link>https://www.modelscope.cn/models/moonshotai/Kimi-K3.1-Pro:auto</link>
+    <guid isPermaLink="false">modelscope:moonshotai/Kimi-K3.1-Pro:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/moonshotai/Kimi-K3.1-Pro:auto">ModelScope</source>
+    <description>Model: moonshotai/Kimi-K3.1-Pro:auto
+Namespace: moonshotai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>moonshotai</category>
+  </item>
+  <item>
+    <title>【ModelScope】moonshotai/Kimi-K3:auto</title>
+    <link>https://www.modelscope.cn/models/moonshotai/Kimi-K3:auto</link>
+    <guid isPermaLink="false">modelscope:moonshotai/Kimi-K3:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/moonshotai/Kimi-K3:auto">ModelScope</source>
+    <description>Model: moonshotai/Kimi-K3:auto
+Namespace: moonshotai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>moonshotai</category>
+  </item>
+  <item>
+    <title>【ModelScope】stepfun-ai/Step-3.5-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/stepfun-ai/Step-3.5-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:stepfun-ai/Step-3.5-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/stepfun-ai/Step-3.5-Flash:auto">ModelScope</source>
+    <description>Model: stepfun-ai/Step-3.5-Flash:auto
+Namespace: stepfun-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>stepfun-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】stepfun-ai/Step-3.7-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/stepfun-ai/Step-3.7-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:stepfun-ai/Step-3.7-Flash:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/stepfun-ai/Step-3.7-Flash:auto">ModelScope</source>
+    <description>Model: stepfun-ai/Step-3.7-Flash:auto
+Namespace: stepfun-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>stepfun-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】stepfun-ai/Step-5-Preview:auto</title>
+    <link>https://www.modelscope.cn/models/stepfun-ai/Step-5-Preview:auto</link>
+    <guid isPermaLink="false">modelscope:stepfun-ai/Step-5-Preview:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/stepfun-ai/Step-5-Preview:auto">ModelScope</source>
+    <description>Model: stepfun-ai/Step-5-Preview:auto
+Namespace: stepfun-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>stepfun-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】stepfun-ai/step3:auto</title>
+    <link>https://www.modelscope.cn/models/stepfun-ai/step3:auto</link>
+    <guid isPermaLink="false">modelscope:stepfun-ai/step3:auto</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:58 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/stepfun-ai/step3:auto">ModelScope</source>
+    <description>Model: stepfun-ai/step3:auto
+Namespace: stepfun-ai
+Owner: system
+Created: 2026-12-24 13:15:58 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>stepfun-ai</category>
+  </item>
+  <item>
+    <title>【AMD】Muse-Glimmer-1.5-30B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Muse-Glimmer-1.5-30B</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:40 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Muse-Glimmer-1.5-30B served by the AMD GPU Cloud
+Publisher: Meta
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 1,048,576
+Model ID: model_gateway:Muse-Glimmer-1.5-30B
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Meta</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
+  <item>
+    <title>【AMD】ROCm-Handbook-27B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:ROCm-Handbook-27B</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:39 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>A Chinese-language assistant for AMD ROCm developers, fine-tuned from Qwen3.8-27B. Include reference text in your question, and it answers from that text with citations. Without references, model names, versions and figures may be wrong.
+Publisher: Radeon Cloud
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 262,144
+Model ID: model_gateway:ROCm-Handbook-27B
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Radeon Cloud</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
+  <item>
+    <title>【AMD】Hy4.1-flash</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Hy4.1-flash</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:38 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Hy4.1-flash served by the AMD GPU Cloud
+Publisher: Tencent
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 1,048,320
+Model ID: model_gateway:Hy4.1-flash
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.14 pts / 1M tokens • Output: 0.28 pts / 1M tokens • Cache read: 0.0028 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Tencent</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
   <item>
     <title>【NVIDIA】glm-5-3-flash</title>
     <link>https://build.nvidia.com/z-ai/glm-5-3-flash</link>
     <guid isPermaLink="false">https://build.nvidia.com/z-ai/glm-5-3-flash</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/z-ai/glm-5-3-flash">NVIDIA</source>
     <description>Multimodal 320B-total / 18B-active MoE with hybrid KDA and sparse MLA attention, native FP8 weights, reasoning and tool calling.
 Features: Free Endpoint</description>
@@ -21,7 +607,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Kumo Relational</title>
     <link>https://build.nvidia.com/nvidia/kumo-relational</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/kumo-relational</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/kumo-relational">NVIDIA</source>
     <description>A relational foundation model for prediction over structured, multi-table data.
 Features: Downloadable | Free Endpoint</description>
@@ -33,7 +619,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】3D Body Pose</title>
     <link>https://build.nvidia.com/nvidia/body-pose</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/body-pose</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/body-pose">NVIDIA</source>
     <description>Estimate 3D human body pose and skeleton from video input.
 Features: Downloadable | Free Endpoint</description>
@@ -45,7 +631,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】Kumo Tabular</title>
     <link>https://build.nvidia.com/nvidia/kumo-tabular</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/kumo-tabular</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/kumo-tabular">NVIDIA</source>
     <description>A tabular in-context learning model for classification and regression over structured tables.
 Features: Downloadable | Free Endpoint</description>
@@ -57,7 +643,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】Step 5 Preview</title>
     <link>https://build.nvidia.com/stepfun-ai/step-5-preview</link>
     <guid isPermaLink="false">https://build.nvidia.com/stepfun-ai/step-5-preview</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/stepfun-ai/step-5-preview">NVIDIA</source>
     <description>Preview of StepFun's Step 5: ~600B-total / 27B-active multimodal MoE (text and image in, text out) with 1M context, reasoning and tool calling, served in NVFP4.
 Features: Free Endpoint</description>
@@ -68,7 +654,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-super-vl-120b-a12b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-super-vl-120b-a12b">NVIDIA</source>
     <description>Nemotron 3.5 Super early-access reasoning model for agentic, coding, tool-calling, and multimodal workloads
 Features: Free Endpoint</description>
@@ -79,7 +665,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】flux-3-image-klein</title>
     <link>https://build.nvidia.com/black-forest-labs/flux-3-image-klein</link>
     <guid isPermaLink="false">https://build.nvidia.com/black-forest-labs/flux-3-image-klein</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/black-forest-labs/flux-3-image-klein">NVIDIA</source>
     <description>FLUX 3 Image Klein is a state-of-the-art open-weight image generation and editing model
 Features: Downloadable</description>
@@ -90,7 +676,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】rfd4-proteina</title>
     <link>https://build.nvidia.com/ipd/rfd4-proteina</link>
     <guid isPermaLink="false">https://build.nvidia.com/ipd/rfd4-proteina</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/ipd/rfd4-proteina">NVIDIA</source>
     <description>A unified generative model for protein, enzyme, binder and antibody design.
 Features: Free Endpoint</description>
@@ -101,7 +687,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】minimax-m3.1-flash</title>
     <link>https://build.nvidia.com/minimaxai/minimax-m3.1-flash</link>
     <guid isPermaLink="false">https://build.nvidia.com/minimaxai/minimax-m3.1-flash</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/minimaxai/minimax-m3.1-flash">NVIDIA</source>
     <description>MiniMax-M3.1-Flash is a native multimodal mixture-of-experts model for coding, agentic workflows, computer use, and cybersecurity.
 Features: Free Endpoint</description>
@@ -112,7 +698,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-embed-8b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-embed-8b">NVIDIA</source>
     <description>8B multimodal embedding model for text and document-image retrieval in RAG applications.
 Features: Downloadable</description>
@@ -123,7 +709,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】nemotron-3.5-embed-1b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-embed-1b">NVIDIA</source>
     <description>1B multimodal embedding model for text and document-image retrieval in RAG applications.
 Features: Downloadable</description>
@@ -134,7 +720,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】nemotron-3.5-rerank-8b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-rerank-8b">NVIDIA</source>
     <description>8B multimodal reranking model that scores how relevant a text or document-image passage is to a query.
 Features: Downloadable</description>
@@ -145,7 +731,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】Nemotron 3.5 Bolt E4B</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-bolt-e4b">NVIDIA</source>
     <description>Compact text model for reasoning, tool calling, and agentic chat.
 Features: Free Endpoint</description>
@@ -156,7 +742,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-3.5-parse</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-parse</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-parse</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-parse">NVIDIA</source>
     <description>Extract text, tables, and document layout from page images.
 Features: Downloadable</description>
@@ -167,7 +753,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】kimi-k3.1-pro</title>
     <link>https://build.nvidia.com/moonshotai/kimi-k3_1-pro</link>
     <guid isPermaLink="false">https://build.nvidia.com/moonshotai/kimi-k3_1-pro</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/moonshotai/kimi-k3_1-pro">NVIDIA</source>
     <description>3T-class open model with 1M-token context specialized for agentic coding, 3D modeling, and finance
 Features: Downloadable | Free Endpoint</description>
@@ -179,7 +765,7 @@ Features: Downloadable | Free Endpoint</description>
     <title>【NVIDIA】gliner2-pii</title>
     <link>https://build.nvidia.com/fastino/gliner2-pii</link>
     <guid isPermaLink="false">https://build.nvidia.com/fastino/gliner2-pii</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/fastino/gliner2-pii">NVIDIA</source>
     <description>Extract PII character spans and confidence scores with the Fastino GLiNER2 privacy filter.
 Features: Free Endpoint</description>
@@ -190,7 +776,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】nemotron-transcribe</title>
     <link>https://build.nvidia.com/nvidia/nemotron-transcribe</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-transcribe</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-transcribe">NVIDIA</source>
     <description>Multilingual offline speech transcription and speech translation.
 Features: Downloadable</description>
@@ -201,7 +787,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】nemotron-3.5-rerank-1b</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3_5-rerank-1b">NVIDIA</source>
     <description>1B multimodal reranking model that scores how relevant a text or document-image passage is to a query.
 Features: Downloadable</description>
@@ -212,7 +798,7 @@ Features: Downloadable</description>
     <title>【NVIDIA】Inkling 2 Small</title>
     <link>https://build.nvidia.com/thinkingmachines/inkling-2-small</link>
     <guid isPermaLink="false">https://build.nvidia.com/thinkingmachines/inkling-2-small</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/thinkingmachines/inkling-2-small">NVIDIA</source>
     <description>Inkling 2 Small is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.
 Features: Free Endpoint</description>
@@ -223,7 +809,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Perplexity Decider v1.3</title>
     <link>https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3</link>
     <guid isPermaLink="false">https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/perplexity-ai/pplx-decider-v1-3">NVIDIA</source>
     <description>Structured decisions and probabilities for text classification, routing, and scoring.
 Features: Free Endpoint</description>
@@ -234,7 +820,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Inkling 2 Mini</title>
     <link>https://build.nvidia.com/thinkingmachines/inkling-2-mini</link>
     <guid isPermaLink="false">https://build.nvidia.com/thinkingmachines/inkling-2-mini</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/thinkingmachines/inkling-2-mini">NVIDIA</source>
     <description>Inkling 2 Mini is a general-purpose multimodal model that accepts text and image inputs and generates text outputs.
 Features: Free Endpoint</description>
@@ -245,7 +831,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】Qwen4-35B-A3B</title>
     <link>https://build.nvidia.com/qwen/qwen4-35b-a3b</link>
     <guid isPermaLink="false">https://build.nvidia.com/qwen/qwen4-35b-a3b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/qwen/qwen4-35b-a3b">NVIDIA</source>
     <description>Alibaba Qwen 4-35B-A3B is a vision-language model developed by the Qwen Team at Alibaba for reasoning, coding, visual understanding, and long-horizon agentic tasks.</description>
     <category>Qwen</category>
@@ -254,7 +840,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】NVIDIA Nemotron 3.5 Decision 8B</title>
     <link>https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b</link>
     <guid isPermaLink="false">https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/nvidia/nemotron-3.5-decision-8b">NVIDIA</source>
     <description>Structured decisions and probabilities for text classification, routing, and scoring.
 Features: Free Endpoint</description>
@@ -265,7 +851,7 @@ Features: Free Endpoint</description>
     <title>【NVIDIA】TRELLIS.2</title>
     <link>https://build.nvidia.com/microsoft/trellis.2</link>
     <guid isPermaLink="false">https://build.nvidia.com/microsoft/trellis.2</guid>
-    <pubDate>Thu, 24 Dec 2026 04:55:10 +0000</pubDate>
+    <pubDate>Thu, 24 Dec 2026 13:15:35 +0000</pubDate>
     <source url="https://build.nvidia.com/microsoft/trellis.2">NVIDIA</source>
     <description>TRELLIS.2 is a state-of-the-art large 3D generative model designed for high-fidelity image-to-3D generation.
 Features: Downloadable</description>
@@ -308,12 +894,38 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>deepseek-ai</category>
   </item>
   <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4.1-Flash-1017:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4.1-Flash-1017:auto</guid>
+    <pubDate>Tue, 15 Dec 2026 11:32:27 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1017:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4.1-Flash-1017:auto
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-12-15 11:32:27 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
     <title>【ModelScope】XingChen-AGI/Xing4.0-29B-Intent</title>
     <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent</link>
     <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.0-29B-Intent</guid>
     <pubDate>Wed, 09 Dec 2026 11:04:21 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent">ModelScope</source>
     <description>Model: XingChen-AGI/Xing4.0-29B-Intent
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-12-09 11:04:21 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
+  </item>
+  <item>
+    <title>【ModelScope】XingChen-AGI/Xing4.0-29B-Intent:auto</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent:auto</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.0-29B-Intent:auto</guid>
+    <pubDate>Wed, 09 Dec 2026 11:04:21 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-Intent:auto">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.0-29B-Intent:auto
 Namespace: XingChen-AGI
 Owner: system
 Created: 2026-12-09 11:04:21 UTC
@@ -334,12 +946,38 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>XingChen-AGI</category>
   </item>
   <item>
+    <title>【ModelScope】XingChen-AGI/Xing4.0-29B-A4B:auto</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-A4B:auto</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.0-29B-A4B:auto</guid>
+    <pubDate>Wed, 09 Dec 2026 11:04:04 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.0-29B-A4B:auto">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.0-29B-A4B:auto
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-12-09 11:04:04 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
+  </item>
+  <item>
     <title>【ModelScope】Qwen/Qwen4-35B-A3B</title>
     <link>https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B</link>
     <guid isPermaLink="false">modelscope:Qwen/Qwen4-35B-A3B</guid>
     <pubDate>Fri, 04 Dec 2026 10:19:13 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B">ModelScope</source>
     <description>Model: Qwen/Qwen4-35B-A3B
+Namespace: Qwen
+Owner: system
+Created: 2026-12-04 10:19:13 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen4-35B-A3B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen4-35B-A3B:auto</guid>
+    <pubDate>Fri, 04 Dec 2026 10:19:13 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen4-35B-A3B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen4-35B-A3B:auto
 Namespace: Qwen
 Owner: system
 Created: 2026-12-04 10:19:13 UTC
@@ -382,26 +1020,17 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>XingChen-AGI</category>
   </item>
   <item>
-    <title>【AMD】Hy4-flash</title>
-    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
-    <guid isPermaLink="false">amd:model_gateway:Hy4-flash</guid>
-    <pubDate>Wed, 25 Nov 2026 16:48:14 +0000</pubDate>
-    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
-    <description>Hy4-flash served by the AMD GPU Cloud
-Publisher: Tencent
-Badge: Free
-Status: Free
-Use Case: VLM (Vision)
-Providers: Radeon Cloud
-Context Length: 1,048,320
-Model ID: model_gateway:Hy4-flash
-Tags: #API #OpenAI compatible
-Pricing: Input: 0.14 pts / 1M tokens • Output: 0.28 pts / 1M tokens • Cache read: 0.0028 pts / 1M tokens</description>
-    <category>Free</category>
-    <category>VLM (Vision)</category>
-    <category>Tencent</category>
-    <category>API</category>
-    <category>OpenAI compatible</category>
+    <title>【ModelScope】XingChen-AGI/Xing4.1-Preview:auto</title>
+    <link>https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview:auto</link>
+    <guid isPermaLink="false">modelscope:XingChen-AGI/Xing4.1-Preview:auto</guid>
+    <pubDate>Mon, 30 Nov 2026 11:19:19 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XingChen-AGI/Xing4.1-Preview:auto">ModelScope</source>
+    <description>Model: XingChen-AGI/Xing4.1-Preview:auto
+Namespace: XingChen-AGI
+Owner: system
+Created: 2026-11-30 11:19:19 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XingChen-AGI</category>
   </item>
   <item>
     <title>【ModelScope】deepseek-ai/DeepSeek-V4.1-Flash-1214</title>
@@ -410,6 +1039,19 @@ Pricing: Input: 0.14 pts / 1M tokens • Output: 0.28 pts / 1M tokens • Cache 
     <pubDate>Mon, 19 Oct 2026 09:55:35 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214">ModelScope</source>
     <description>Model: deepseek-ai/DeepSeek-V4.1-Flash-1214
+Namespace: deepseek-ai
+Owner: system
+Created: 2026-10-19 09:55:35 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>deepseek-ai</category>
+  </item>
+  <item>
+    <title>【ModelScope】deepseek-ai/DeepSeek-V4.1-Flash-1214:auto</title>
+    <link>https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214:auto</link>
+    <guid isPermaLink="false">modelscope:deepseek-ai/DeepSeek-V4.1-Flash-1214:auto</guid>
+    <pubDate>Mon, 19 Oct 2026 09:55:35 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/deepseek-ai/DeepSeek-V4.1-Flash-1214:auto">ModelScope</source>
+    <description>Model: deepseek-ai/DeepSeek-V4.1-Flash-1214:auto
 Namespace: deepseek-ai
 Owner: system
 Created: 2026-10-19 09:55:35 UTC
@@ -678,12 +1320,38 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>nex-agi</category>
   </item>
   <item>
+    <title>【ModelScope】nex-agi/Nex-N2.5-Pro:auto</title>
+    <link>https://www.modelscope.cn/models/nex-agi/Nex-N2.5-Pro:auto</link>
+    <guid isPermaLink="false">modelscope:nex-agi/Nex-N2.5-Pro:auto</guid>
+    <pubDate>Fri, 11 Sep 2026 19:05:23 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/nex-agi/Nex-N2.5-Pro:auto">ModelScope</source>
+    <description>Model: nex-agi/Nex-N2.5-Pro:auto
+Namespace: nex-agi
+Owner: system
+Created: 2026-09-11 19:05:23 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>nex-agi</category>
+  </item>
+  <item>
     <title>【ModelScope】nex-agi/Nex-N2.5-mini</title>
     <link>https://www.modelscope.cn/models/nex-agi/Nex-N2.5-mini</link>
     <guid isPermaLink="false">modelscope:nex-agi/Nex-N2.5-mini</guid>
     <pubDate>Fri, 11 Sep 2026 19:04:08 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/nex-agi/Nex-N2.5-mini">ModelScope</source>
     <description>Model: nex-agi/Nex-N2.5-mini
+Namespace: nex-agi
+Owner: system
+Created: 2026-09-11 19:04:08 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>nex-agi</category>
+  </item>
+  <item>
+    <title>【ModelScope】nex-agi/Nex-N2.5-mini:auto</title>
+    <link>https://www.modelscope.cn/models/nex-agi/Nex-N2.5-mini:auto</link>
+    <guid isPermaLink="false">modelscope:nex-agi/Nex-N2.5-mini:auto</guid>
+    <pubDate>Fri, 11 Sep 2026 19:04:08 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/nex-agi/Nex-N2.5-mini:auto">ModelScope</source>
+    <description>Model: nex-agi/Nex-N2.5-mini:auto
 Namespace: nex-agi
 Owner: system
 Created: 2026-09-11 19:04:08 UTC
@@ -770,6 +1438,19 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>Qwen</category>
   </item>
   <item>
+    <title>【ModelScope】Qwen/Qwen3.8-Flash-Next:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.8-Flash-Next:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.8-Flash-Next:auto</guid>
+    <pubDate>Wed, 26 Aug 2026 23:37:31 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.8-Flash-Next:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.8-Flash-Next:auto
+Namespace: Qwen
+Owner: system
+Created: 2026-08-26 23:37:31 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
     <title>【ModelScope】early-access/EA-29B-A4B</title>
     <link>https://www.modelscope.cn/models/early-access/EA-29B-A4B</link>
     <guid isPermaLink="false">modelscope:early-access/EA-29B-A4B</guid>
@@ -783,12 +1464,38 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>early-access</category>
   </item>
   <item>
+    <title>【ModelScope】early-access/EA-29B-A4B:auto</title>
+    <link>https://www.modelscope.cn/models/early-access/EA-29B-A4B:auto</link>
+    <guid isPermaLink="false">modelscope:early-access/EA-29B-A4B:auto</guid>
+    <pubDate>Fri, 21 Aug 2026 16:32:51 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/early-access/EA-29B-A4B:auto">ModelScope</source>
+    <description>Model: early-access/EA-29B-A4B:auto
+Namespace: early-access
+Owner: system
+Created: 2026-08-21 16:32:51 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>early-access</category>
+  </item>
+  <item>
     <title>【ModelScope】Qwen/Qwen3.8-27B</title>
     <link>https://www.modelscope.cn/models/Qwen/Qwen3.8-27B</link>
     <guid isPermaLink="false">modelscope:Qwen/Qwen3.8-27B</guid>
     <pubDate>Wed, 19 Aug 2026 16:49:38 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B">ModelScope</source>
     <description>Model: Qwen/Qwen3.8-27B
+Namespace: Qwen
+Owner: system
+Created: 2026-08-19 16:49:38 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen3.8-27B:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen3.8-27B:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen3.8-27B:auto</guid>
+    <pubDate>Wed, 19 Aug 2026 16:49:38 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen3.8-27B:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen3.8-27B:auto
 Namespace: Qwen
 Owner: system
 Created: 2026-08-19 16:49:38 UTC
@@ -900,12 +1607,38 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>Shanghai_AI_Laboratory</category>
   </item>
   <item>
+    <title>【ModelScope】Shanghai_AI_Laboratory/Intern-S2-Preview:auto</title>
+    <link>https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S2-Preview:auto</link>
+    <guid isPermaLink="false">modelscope:Shanghai_AI_Laboratory/Intern-S2-Preview:auto</guid>
+    <pubDate>Fri, 15 May 2026 20:48:38 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S2-Preview:auto">ModelScope</source>
+    <description>Model: Shanghai_AI_Laboratory/Intern-S2-Preview:auto
+Namespace: Shanghai_AI_Laboratory
+Owner: system
+Created: 2026-05-15 20:48:38 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Shanghai_AI_Laboratory</category>
+  </item>
+  <item>
     <title>【ModelScope】MedAIBase/AntAngelMed</title>
     <link>https://www.modelscope.cn/models/MedAIBase/AntAngelMed</link>
     <guid isPermaLink="false">modelscope:MedAIBase/AntAngelMed</guid>
     <pubDate>Mon, 11 May 2026 15:38:25 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/MedAIBase/AntAngelMed">ModelScope</source>
     <description>Model: MedAIBase/AntAngelMed
+Namespace: MedAIBase
+Owner: system
+Created: 2026-05-11 15:38:25 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MedAIBase</category>
+  </item>
+  <item>
+    <title>【ModelScope】MedAIBase/AntAngelMed:auto</title>
+    <link>https://www.modelscope.cn/models/MedAIBase/AntAngelMed:auto</link>
+    <guid isPermaLink="false">modelscope:MedAIBase/AntAngelMed:auto</guid>
+    <pubDate>Mon, 11 May 2026 15:38:25 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MedAIBase/AntAngelMed:auto">ModelScope</source>
+    <description>Model: MedAIBase/AntAngelMed:auto
 Namespace: MedAIBase
 Owner: system
 Created: 2026-05-11 15:38:25 UTC
@@ -978,6 +1711,19 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>meituan-longcat</category>
   </item>
   <item>
+    <title>【ModelScope】meituan-longcat/LongCat-Flash-Lite:auto</title>
+    <link>https://www.modelscope.cn/models/meituan-longcat/LongCat-Flash-Lite:auto</link>
+    <guid isPermaLink="false">modelscope:meituan-longcat/LongCat-Flash-Lite:auto</guid>
+    <pubDate>Fri, 06 Feb 2026 16:47:14 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/meituan-longcat/LongCat-Flash-Lite:auto">ModelScope</source>
+    <description>Model: meituan-longcat/LongCat-Flash-Lite:auto
+Namespace: meituan-longcat
+Owner: system
+Created: 2026-02-06 16:47:14 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>meituan-longcat</category>
+  </item>
+  <item>
     <title>【ModelScope】stepfun-ai/Step-3.5-Flash</title>
     <link>https://www.modelscope.cn/models/stepfun-ai/Step-3.5-Flash</link>
     <guid isPermaLink="false">modelscope:stepfun-ai/Step-3.5-Flash</guid>
@@ -1004,6 +1750,19 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>ZhipuAI</category>
   </item>
   <item>
+    <title>【ModelScope】ZhipuAI/GLM-4.7-Flash:auto</title>
+    <link>https://www.modelscope.cn/models/ZhipuAI/GLM-4.7-Flash:auto</link>
+    <guid isPermaLink="false">modelscope:ZhipuAI/GLM-4.7-Flash:auto</guid>
+    <pubDate>Mon, 19 Jan 2026 23:39:48 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/ZhipuAI/GLM-4.7-Flash:auto">ModelScope</source>
+    <description>Model: ZhipuAI/GLM-4.7-Flash:auto
+Namespace: ZhipuAI
+Owner: system
+Created: 2026-01-19 23:39:48 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>ZhipuAI</category>
+  </item>
+  <item>
     <title>【ModelScope】MusePublic/Qwen-Image-Edit</title>
     <link>https://www.modelscope.cn/models/MusePublic/Qwen-Image-Edit</link>
     <guid isPermaLink="false">modelscope:MusePublic/Qwen-Image-Edit</guid>
@@ -1023,6 +1782,32 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <pubDate>Fri, 10 Oct 2025 15:59:43 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/Qwen/Qwen-Image-Edit">ModelScope</source>
     <description>Model: Qwen/Qwen-Image-Edit
+Namespace: Qwen
+Owner: system
+Created: 2025-10-10 15:59:43 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Qwen</category>
+  </item>
+  <item>
+    <title>【ModelScope】MusePublic/Qwen-Image-Edit:auto</title>
+    <link>https://www.modelscope.cn/models/MusePublic/Qwen-Image-Edit:auto</link>
+    <guid isPermaLink="false">modelscope:MusePublic/Qwen-Image-Edit:auto</guid>
+    <pubDate>Fri, 10 Oct 2025 15:59:43 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MusePublic/Qwen-Image-Edit:auto">ModelScope</source>
+    <description>Model: MusePublic/Qwen-Image-Edit:auto
+Namespace: MusePublic
+Owner: system
+Created: 2025-10-10 15:59:43 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MusePublic</category>
+  </item>
+  <item>
+    <title>【ModelScope】Qwen/Qwen-Image-Edit:auto</title>
+    <link>https://www.modelscope.cn/models/Qwen/Qwen-Image-Edit:auto</link>
+    <guid isPermaLink="false">modelscope:Qwen/Qwen-Image-Edit:auto</guid>
+    <pubDate>Fri, 10 Oct 2025 15:59:43 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Qwen/Qwen-Image-Edit:auto">ModelScope</source>
+    <description>Model: Qwen/Qwen-Image-Edit:auto
 Namespace: Qwen
 Owner: system
 Created: 2025-10-10 15:59:43 UTC
@@ -1062,6 +1847,45 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <pubDate>Mon, 29 Sep 2025 08:57:45 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1-mini">ModelScope</source>
     <description>Model: Shanghai_AI_Laboratory/Intern-S1-mini
+Namespace: Shanghai_AI_Laboratory
+Owner: system
+Created: 2025-09-29 08:57:45 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Shanghai_AI_Laboratory</category>
+  </item>
+  <item>
+    <title>【ModelScope】OpenGVLab/InternVL3_5-241B-A28B:auto</title>
+    <link>https://www.modelscope.cn/models/OpenGVLab/InternVL3_5-241B-A28B:auto</link>
+    <guid isPermaLink="false">modelscope:OpenGVLab/InternVL3_5-241B-A28B:auto</guid>
+    <pubDate>Mon, 29 Sep 2025 08:57:45 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/OpenGVLab/InternVL3_5-241B-A28B:auto">ModelScope</source>
+    <description>Model: OpenGVLab/InternVL3_5-241B-A28B:auto
+Namespace: OpenGVLab
+Owner: system
+Created: 2025-09-29 08:57:45 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>OpenGVLab</category>
+  </item>
+  <item>
+    <title>【ModelScope】Shanghai_AI_Laboratory/Intern-S1-mini:auto</title>
+    <link>https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1-mini:auto</link>
+    <guid isPermaLink="false">modelscope:Shanghai_AI_Laboratory/Intern-S1-mini:auto</guid>
+    <pubDate>Mon, 29 Sep 2025 08:57:45 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1-mini:auto">ModelScope</source>
+    <description>Model: Shanghai_AI_Laboratory/Intern-S1-mini:auto
+Namespace: Shanghai_AI_Laboratory
+Owner: system
+Created: 2025-09-29 08:57:45 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>Shanghai_AI_Laboratory</category>
+  </item>
+  <item>
+    <title>【ModelScope】Shanghai_AI_Laboratory/Intern-S1:auto</title>
+    <link>https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1:auto</link>
+    <guid isPermaLink="false">modelscope:Shanghai_AI_Laboratory/Intern-S1:auto</guid>
+    <pubDate>Mon, 29 Sep 2025 08:57:45 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/Shanghai_AI_Laboratory/Intern-S1:auto">ModelScope</source>
+    <description>Model: Shanghai_AI_Laboratory/Intern-S1:auto
 Namespace: Shanghai_AI_Laboratory
 Owner: system
 Created: 2025-09-29 08:57:45 UTC
@@ -1134,12 +1958,90 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>PaddlePaddle</category>
   </item>
   <item>
+    <title>【ModelScope】MiniMax/MiniMax-M1-80k:auto</title>
+    <link>https://www.modelscope.cn/models/MiniMax/MiniMax-M1-80k:auto</link>
+    <guid isPermaLink="false">modelscope:MiniMax/MiniMax-M1-80k:auto</guid>
+    <pubDate>Sun, 29 Jun 2025 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/MiniMax/MiniMax-M1-80k:auto">ModelScope</source>
+    <description>Model: MiniMax/MiniMax-M1-80k:auto
+Namespace: MiniMax
+Owner: system
+Created: 2025-06-29 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>MiniMax</category>
+  </item>
+  <item>
+    <title>【ModelScope】PaddlePaddle/ERNIE-4.5-0.3B-PT:auto</title>
+    <link>https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-0.3B-PT:auto</link>
+    <guid isPermaLink="false">modelscope:PaddlePaddle/ERNIE-4.5-0.3B-PT:auto</guid>
+    <pubDate>Sun, 29 Jun 2025 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-0.3B-PT:auto">ModelScope</source>
+    <description>Model: PaddlePaddle/ERNIE-4.5-0.3B-PT:auto
+Namespace: PaddlePaddle
+Owner: system
+Created: 2025-06-29 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>PaddlePaddle</category>
+  </item>
+  <item>
+    <title>【ModelScope】PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto</title>
+    <link>https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto</link>
+    <guid isPermaLink="false">modelscope:PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto</guid>
+    <pubDate>Sun, 29 Jun 2025 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto">ModelScope</source>
+    <description>Model: PaddlePaddle/ERNIE-4.5-21B-A3B-PT:auto
+Namespace: PaddlePaddle
+Owner: system
+Created: 2025-06-29 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>PaddlePaddle</category>
+  </item>
+  <item>
+    <title>【ModelScope】PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto</title>
+    <link>https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto</link>
+    <guid isPermaLink="false">modelscope:PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto</guid>
+    <pubDate>Sun, 29 Jun 2025 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto">ModelScope</source>
+    <description>Model: PaddlePaddle/ERNIE-4.5-300B-A47B-PT:auto
+Namespace: PaddlePaddle
+Owner: system
+Created: 2025-06-29 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>PaddlePaddle</category>
+  </item>
+  <item>
+    <title>【ModelScope】PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT:auto</title>
+    <link>https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT:auto</link>
+    <guid isPermaLink="false">modelscope:PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT:auto</guid>
+    <pubDate>Sun, 29 Jun 2025 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT:auto">ModelScope</source>
+    <description>Model: PaddlePaddle/ERNIE-4.5-VL-28B-A3B-PT:auto
+Namespace: PaddlePaddle
+Owner: system
+Created: 2025-06-29 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>PaddlePaddle</category>
+  </item>
+  <item>
     <title>【ModelScope】opencompass/CompassJudger-1-32B-Instruct</title>
     <link>https://www.modelscope.cn/models/opencompass/CompassJudger-1-32B-Instruct</link>
     <guid isPermaLink="false">modelscope:opencompass/CompassJudger-1-32B-Instruct</guid>
     <pubDate>Thu, 05 Dec 2024 16:00:00 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/opencompass/CompassJudger-1-32B-Instruct">ModelScope</source>
     <description>Model: opencompass/CompassJudger-1-32B-Instruct
+Namespace: opencompass
+Owner: system
+Created: 2024-12-05 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>opencompass</category>
+  </item>
+  <item>
+    <title>【ModelScope】opencompass/CompassJudger-1-32B-Instruct:auto</title>
+    <link>https://www.modelscope.cn/models/opencompass/CompassJudger-1-32B-Instruct:auto</link>
+    <guid isPermaLink="false">modelscope:opencompass/CompassJudger-1-32B-Instruct:auto</guid>
+    <pubDate>Thu, 05 Dec 2024 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/opencompass/CompassJudger-1-32B-Instruct:auto">ModelScope</source>
+    <description>Model: opencompass/CompassJudger-1-32B-Instruct:auto
 Namespace: opencompass
 Owner: system
 Created: 2024-12-05 16:00:00 UTC
@@ -1173,12 +2075,51 @@ Endpoint: https://api-inference.modelscope.cn/v1/models</description>
     <category>XGenerationLab</category>
   </item>
   <item>
+    <title>【ModelScope】XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto</title>
+    <link>https://www.modelscope.cn/models/XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto</link>
+    <guid isPermaLink="false">modelscope:XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto</guid>
+    <pubDate>Mon, 25 Nov 2024 06:51:37 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto">ModelScope</source>
+    <description>Model: XGenerationLab/XiYanSQL-QwenCoder-32B-2412:auto
+Namespace: XGenerationLab
+Owner: system
+Created: 2024-11-25 06:51:37 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XGenerationLab</category>
+  </item>
+  <item>
+    <title>【ModelScope】XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto</title>
+    <link>https://www.modelscope.cn/models/XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto</link>
+    <guid isPermaLink="false">modelscope:XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto</guid>
+    <pubDate>Mon, 25 Nov 2024 06:51:37 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto">ModelScope</source>
+    <description>Model: XGenerationLab/XiYanSQL-QwenCoder-32B-2504:auto
+Namespace: XGenerationLab
+Owner: system
+Created: 2024-11-25 06:51:37 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>XGenerationLab</category>
+  </item>
+  <item>
     <title>【ModelScope】mistralai/Mistral-Large-Instruct-2407</title>
     <link>https://www.modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407</link>
     <guid isPermaLink="false">modelscope:mistralai/Mistral-Large-Instruct-2407</guid>
     <pubDate>Sun, 30 Jun 2024 16:00:00 +0000</pubDate>
     <source url="https://www.modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407">ModelScope</source>
     <description>Model: mistralai/Mistral-Large-Instruct-2407
+Namespace: mistralai
+Owner: system
+Created: 2024-06-30 16:00:00 UTC
+Endpoint: https://api-inference.modelscope.cn/v1/models</description>
+    <category>mistralai</category>
+  </item>
+  <item>
+    <title>【ModelScope】mistralai/Mistral-Large-Instruct-2407:auto</title>
+    <link>https://www.modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407:auto</link>
+    <guid isPermaLink="false">modelscope:mistralai/Mistral-Large-Instruct-2407:auto</guid>
+    <pubDate>Sun, 30 Jun 2024 16:00:00 +0000</pubDate>
+    <source url="https://www.modelscope.cn/models/mistralai/Mistral-Large-Instruct-2407:auto">ModelScope</source>
+    <description>Model: mistralai/Mistral-Large-Instruct-2407:auto
 Namespace: mistralai
 Owner: system
 Created: 2024-06-30 16:00:00 UTC

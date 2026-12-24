@@ -5,7 +5,73 @@
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
     <description>Model catalog scraped from https://developer.amd.com.cn/radeon/tokenfactory</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 04:55:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:16:01 +0000</lastBuildDate>
+  <item>
+    <title>【AMD】Muse-Glimmer-1.5-30B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Muse-Glimmer-1.5-30B</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:40 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Muse-Glimmer-1.5-30B served by the AMD GPU Cloud
+Publisher: Meta
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 1,048,576
+Model ID: model_gateway:Muse-Glimmer-1.5-30B
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Meta</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
+  <item>
+    <title>【AMD】ROCm-Handbook-27B</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:ROCm-Handbook-27B</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:39 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>A Chinese-language assistant for AMD ROCm developers, fine-tuned from Qwen3.8-27B. Include reference text in your question, and it answers from that text with citations. Without references, model names, versions and figures may be wrong.
+Publisher: Radeon Cloud
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 262,144
+Model ID: model_gateway:ROCm-Handbook-27B
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache read: 0.0007 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Radeon Cloud</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
+  <item>
+    <title>【AMD】Hy4.1-flash</title>
+    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
+    <guid isPermaLink="false">amd:model_gateway:Hy4.1-flash</guid>
+    <pubDate>Thu, 24 Dec 2026 13:15:38 +0000</pubDate>
+    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
+    <description>Hy4.1-flash served by the AMD GPU Cloud
+Publisher: Tencent
+Badge: Free
+Status: Free
+Use Case: VLM (Vision)
+Providers: Radeon Cloud
+Context Length: 1,048,320
+Model ID: model_gateway:Hy4.1-flash
+Tags: #API #OpenAI compatible
+Pricing: Input: 0.14 pts / 1M tokens • Output: 0.28 pts / 1M tokens • Cache read: 0.0028 pts / 1M tokens</description>
+    <category>Free</category>
+    <category>VLM (Vision)</category>
+    <category>Tencent</category>
+    <category>API</category>
+    <category>OpenAI compatible</category>
+  </item>
   <item>
     <title>【AMD】Qwen3-Embedding-8B</title>
     <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
@@ -47,28 +113,6 @@ Pricing: Input: 0.035 pts / 1M tokens • Output: 0.07 pts / 1M tokens • Cache
     <category>Free</category>
     <category>VLM (Vision)</category>
     <category>Qwen</category>
-    <category>API</category>
-    <category>OpenAI compatible</category>
-  </item>
-  <item>
-    <title>【AMD】Hy4-flash</title>
-    <link>https://developer.amd.com.cn/radeon/tokenfactory</link>
-    <guid isPermaLink="false">amd:model_gateway:Hy4-flash</guid>
-    <pubDate>Wed, 25 Nov 2026 16:48:14 +0000</pubDate>
-    <source url="https://developer.amd.com.cn/radeon/tokenfactory">AMD</source>
-    <description>Hy4-flash served by the AMD GPU Cloud
-Publisher: Tencent
-Badge: Free
-Status: Free
-Use Case: VLM (Vision)
-Providers: Radeon Cloud
-Context Length: 1,048,320
-Model ID: model_gateway:Hy4-flash
-Tags: #API #OpenAI compatible
-Pricing: Input: 0.14 pts / 1M tokens • Output: 0.28 pts / 1M tokens • Cache read: 0.0028 pts / 1M tokens</description>
-    <category>Free</category>
-    <category>VLM (Vision)</category>
-    <category>Tencent</category>
     <category>API</category>
     <category>OpenAI compatible</category>
   </item>
